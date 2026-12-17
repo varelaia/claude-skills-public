@@ -1,18 +1,18 @@
 ---
-name: e2e
+name: prueba-de-extremo-a-extremo
 description: >-
   Gate E2E de SALIDA del embudo (sprint, paso 6, Definition of Done): verificación
   end-to-end por tipo de tarea (deploy/infra, API, bot de mensajería, cambio de BD,
   workflow, code fix) que toca el TRUTH-MAKER y no un proxy — fila en la BD, no "200 OK";
   el handler en el log, no "el workflow se activó" — con control NEGATIVO cuando la falla
-  sería silenciosa o cara. Dispara con "/e2e", "verifica end-to-end", "¿ya quedó?",
+  sería silenciosa o cara. Dispara con "/prueba-de-extremo-a-extremo", "verifica end-to-end", "¿ya quedó?",
   "antes de declarar listo", o cuando sprint llega a la fase DONE. Gate DURO: nunca
   declarar "listo" sin él; si solo puedes tocar el proxy, reporta "no verificado,
   last-known". DISTINTO de refutar (ataca el CLAIM de éxito después; e2e verifica el
   FLUJO).
 ---
 
-# /e2e — verificación end-to-end antes de declarar "listo"
+# /prueba-de-extremo-a-extremo — verificación end-to-end antes de declarar "listo"
 
 Corre la verificación end-to-end para la tarea indicada.
 

@@ -1,5 +1,5 @@
 ---
-name: iso-42001-aims
+name: gestion-de-ia-iso-42001
 description: >-
   Playbook para aplicar ISO/IEC 42001:2023 — el estándar del AI Management
   System (AIMS) — tanto para ASESORAR clientes (gap assessment, Statement of

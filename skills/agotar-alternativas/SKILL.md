@@ -1,5 +1,5 @@
 ---
-name: agotar-antes-de-negar
+name: agotar-alternativas
 description: >-
   Use ANTES de declarar que algo "no existe / no es posible / no está disponible" —
   especialmente una capacidad técnica (modelo, endpoint, flag, feature) — y SIEMPRE

@@ -1,5 +1,5 @@
 ---
-name: document-progress
+name: documentar-avances
 description: >-
   Cierra y documenta una sesión de trabajo sustancial en una sola pasada:
   bitácora (MEMORY.md + topic file), Trinity de manuales (TÉCNICO + OPERATIVO +

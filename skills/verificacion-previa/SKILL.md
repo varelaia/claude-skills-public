@@ -1,17 +1,17 @@
 ---
-name: pre-flight
+name: verificacion-previa
 description: >-
   Gate PRE-FLIGHT del embudo (sprint, paso 3): antes de tocar nada, verifica EN VIVO los
   supuestos técnicos sobre el sistema real — Ubicación, Tráfico, Propiedad, Método de
   deploy, Plan de rollback, Radio de daño — con comandos, no de memoria. Dispara con
-  "/pre-flight", "verifica los supuestos antes", "checa dónde vive el código / cómo se
+  "/verificacion-previa", "verifica los supuestos antes", "checa dónde vive el código / cómo se
   despliega", o cuando sprint llega a la fase PRE-FLIGHT. Separa "creí que" de "verifiqué
   que". DISTINTO de premortem (imagina la falla FUTURA; pre-flight verifica el ESTADO
   ACTUAL) y de e2e (verifica el DONE al final; pre-flight verifica el terreno al inicio).
   Si alguna respuesta es "no estoy seguro", investiga antes de proceder.
 ---
 
-# /pre-flight — verificar los supuestos antes de tocar nada
+# /verificacion-previa — verificar los supuestos antes de tocar nada
 
 Antes de hacer cambios, verifica estos supuestos para la tarea indicada. Cada punto se
 contesta con una **medición en vivo**, no con lo que recuerdas del sistema. Sin esto, el

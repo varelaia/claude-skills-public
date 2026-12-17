@@ -1,5 +1,5 @@
 ---
-name: clarifica-una-a-una
+name: aclarar-paso-a-paso
 description: >-
   Antes de implementar, construir o crear cualquier cosa, clarifica los
   requisitos haciendo preguntas de opción múltiple UNA A LA VEZ (formato

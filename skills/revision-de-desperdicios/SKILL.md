@@ -1,5 +1,5 @@
 ---
-name: lean
+name: revision-de-desperdicios
 description: >-
   Aplica Lean (eliminar muda/desperdicio) a vibecoding + infra: PREVIENE acumulación al
   construir (reuse-before-create, YAGNI, right-size, delete-as-feature) y BARRE lo ya acumulado
@@ -25,7 +25,7 @@ un gate de feedback antes de construir — el gate decide SI construir; este ski
 3. **Sobre-procesamiento** → más ceremonia/precisión que el valor (over-engineering en avance trivial).
 4. **Esperas / handoffs** → pasos bloqueados, syncs redundantes.
 5. **Task-switching** → contexto disperso (también del LLM: "context rot").
-6. **Defectos** → rework por no verificar (lo ataca `/refutar` + `/premortem`).
+6. **Defectos** → rework por no verificar (lo ataca `/refutar` + `/analisis-previo-de-fallos`).
 7. **Relearning** → re-descubrir lo ya sabido (memory mal indexada).
 + **Toil (SRE)**: trabajo manual·repetitivo·automatizable·sin valor perdurable·que escala lineal → automatizar o eliminar la fuente.
 
@@ -35,7 +35,7 @@ un gate de feedback antes de construir — el gate decide SI construir; este ski
 Checklist de 20 segundos. Cada "no" es muda evitada:
 - [ ] **Reuse-before-create** — ¿ya existe esta función/archivo/script? Reusar > crear (DRY, Pragmatic Programmer 1999). El LLM tiende a crear nuevo en vez de reusar (GitClear: copy-paste 8.3%→12.3% 2021-24; *evidencia mixta, ver §7*).
 - [ ] **YAGNI** — ¿lo necesito AHORA o "por si acaso"? Sin demanda real → no se construye (Beck/Fowler).
-- [ ] **Right-size el artefacto** — ¿el output pesado (manual, reporte, dashboard) lo va a leer alguien? Si no → memory/una línea. (Ver gate 0.0 de `document-progress`.)
+- [ ] **Right-size el artefacto** — ¿el output pesado (manual, reporte, dashboard) lo va a leer alguien? Si no → memory/una línea. (Ver gate 0.0 de `documentar-avances`.)
 - [ ] **Cero deps especulativas** — ¿la librería existe y la uso? Verificar antes de instalar (slopsquatting: LLMs alucinan 5.2-21.7% de nombres de paquete — USENIX 2025).
 - [ ] **Delete-as-a-feature** — ¿qué puedo BORRAR al cerrar esto? Negative-LOC es valor.
 - [ ] **Doc solo el "por qué"** — no dupliques en prosa lo que el código ya dice (sprawl + se pone stale).
@@ -103,4 +103,4 @@ exacto, el usuario aprueba. En SSH remoto usa `timeout` para no colgar la sesió
 - DORA −1.5%/−7.2% throughput/stability: **secundario** (cita del PDF, no landing). "Pinboard negative-LOC" quote: **[unverified]**.
 
 ## Referencias
-Skills hermanos: `document-progress` (right-size de docs), `/refutar` y `/premortem` (falsación de supuestos).
+Skills hermanos: `documentar-avances` (right-size de docs), `/refutar` y `/analisis-previo-de-fallos` (falsación de supuestos).
