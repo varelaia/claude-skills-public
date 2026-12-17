@@ -1,9 +1,9 @@
 ---
-name: spec
+name: especificacion
 description: >-
   Gate SPEC del embudo (sprint, paso 2): antes de escribir CUALQUIER código, produce un
   spec de 7 campos — Qué, Por qué, Dónde, Cómo, Casos borde, Verificación, Rollback — y
-  pide aprobación antes de implementar. Dispara con "/spec", "haz el spec", "especifica
+  pide aprobación antes de implementar. Dispara con "/especificacion", "haz el spec", "especifica
   esto antes de tocar código", o cuando sprint llega a la fase SPEC. Default spec-lite (un
   markdown, una vez); sube a spec versionado (SDD pleno) solo si el build es recurrente o
   multi-sesión, hay un cliente en producción con requisito de auditoría, o 2+ personas
@@ -11,7 +11,7 @@ description: >-
   clarifica-una-a-una (desambigua el ENTREGABLE; spec lo detalla ya desambiguado).
 ---
 
-# /spec — definir la solución antes de tocar código
+# /especificacion — definir la solución antes de tocar código
 
 Antes de escribir CUALQUIER código, produce un spec para esta tarea:
 

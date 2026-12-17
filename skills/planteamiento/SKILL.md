@@ -10,7 +10,7 @@ description: >-
   what its root cause is (the GPS-fleet trap — a 5-phase plan built on an N=1 outlier).
   NOT for trivial mechanical work (typo/rename/dep-bump/format), pure informational
   questions, or when the user said "solo hazlo / sin más vueltas". DISTINCT from /refutar
-  (kills a claim/figure), /premortem (future failure of a SOLUTION), and
+  (kills a claim/figure), /analisis-previo-de-fallos (future failure of a SOLUTION), and
   clarifica-una-a-una (requirements of the DELIVERABLE) — planteamiento defines the
   PROBLEM itself. Operacionaliza CPMAI Fase I (Business Understanding).
 ---

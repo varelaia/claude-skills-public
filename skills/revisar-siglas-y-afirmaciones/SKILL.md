@@ -1,5 +1,5 @@
 ---
-name: anti-hype-acronyms-guard
+name: revisar-siglas-y-afirmaciones
 description: "PRE-DELIVERY gate obligatorio: revisa todo PDF/propuesta/email cliente por acrónimos sin métricas medibles, claims de liderazgo sin evidencia, y acumulación de siglas (Mueller alert: 5+ acrónimos seguidos = spam signal). Emite PASS / WARN (con counter-propuesta) / FAIL (con correcciones específicas). Se invoca AUTOMÁTICAMENTE antes de cualquier entrega de propuesta o PDF de auditoría a cliente. Contiene regex Python ejecutables."
 user-invocable: true
 metadata:

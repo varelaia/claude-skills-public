@@ -17,23 +17,23 @@ Versión pública y sanitizada del conjunto de skills de razonamiento. Sin crede
 
 | Skill | Para qué sirve | Base |
 |-------|----------------|------|
-| `agotar-antes-de-negar` | Antes de declarar que algo "no existe / no se puede": agota los métodos de prueba restantes, sobre todo si el usuario disputa la negación | Epistemología operativa |
+| `agotar-alternativas` | Antes de declarar que algo "no existe / no se puede": agota los métodos de prueba restantes, sobre todo si el usuario disputa la negación | Epistemología operativa |
 | `planteamiento` | Gate de entrada: define el problema y su causa raíz (7 campos + 5-Whys) ANTES de especificar o construir | CPMAI Fase I + 5-Whys |
-| `premortem` | Fracaso prospectivo ANTES de build/ship/deploy — imagina cómo falla antes de que falle | Premortem (Gary Klein) |
+| `analisis-previo-de-fallos` | Fracaso prospectivo ANTES de build/ship/deploy — imagina cómo falla antes de que falle | Premortem (Gary Klein) |
 | `refutar` | Falsación popperiana operacional — mata un claim/cifra antes de construir encima | Karl Popper |
-| `lean` | Elimina muda (desperdicio) en vibecoding + infra: previene acumulación y barre lo acumulado | Lean / TPS (Ohno), Poppendieck |
-| `decision-matrix` | Matriz multicriterio ponderada para elegir entre opciones | Análisis de decisión |
+| `revision-de-desperdicios` | Elimina muda (desperdicio) en vibecoding + infra: previene acumulación y barre lo acumulado | Lean / TPS (Ohno), Poppendieck |
+| `matriz-de-decision` | Matriz multicriterio ponderada para elegir entre opciones | Análisis de decisión |
 | `donde-estoy` | Inventario verificado en vivo (4 tiers Kano) + objetivo + matriz de decisión + recomendación con hueco explícito | Kano + análisis de decisión |
-| `clarifica-una-a-una` | Clarifica requisitos con preguntas de opción múltiple UNA A LA VEZ | UX conversacional |
-| `document-progress` | Cierra y documenta una sesión de trabajo en una sola pasada | Bitácora + Trinity de manuales |
-| `iso-42001-aims` | Playbook para aplicar ISO/IEC 42001:2023 (AI Management System) | ISO/IEC 42001:2023 |
-| `orchestration-autonomy-tiers` | Asigna nivel de autonomía T0/T1/T2 a cada tarea según riesgo | ISO 42001 A.6 + CPMAI |
-| `anti-hype-acronyms-guard` | Gate pre-entrega: caza acrónimos sin métricas y claims sin evidencia en PDFs/propuestas | Mueller alert |
-| `prompt-rewrite` | Reescritura disciplinada de system prompts en producción que fallan | Ingeniería de prompts |
-| `sprint` | Conductor del embudo canónico: lleva UNA tarea del problema al done verificado encadenando todos los gates (planteamiento→spec→pre-flight→premortem→build→e2e→refutar→retro) | CPMAI + ágil |
-| `spec` | Gate SPEC: 7 campos (qué/por qué/dónde/cómo/casos borde/verificación/rollback) antes de escribir código; spec-lite por default, SDD pleno solo cuando el riesgo lo paga | Spec-driven development |
-| `pre-flight` | Gate PRE-FLIGHT: verifica EN VIVO ubicación, tráfico, propiedad, método de deploy, rollback y radio de daño antes de tocar nada | Checklist de aviación |
-| `e2e` | Gate de SALIDA (Definition of Done): verificación end-to-end por tipo de tarea que toca el truth-maker, no un proxy, con control negativo | Anti-Gettier (Sosa/Goldman) |
+| `aclarar-paso-a-paso` | Clarifica requisitos con preguntas de opción múltiple UNA A LA VEZ | UX conversacional |
+| `documentar-avances` | Cierra y documenta una sesión de trabajo en una sola pasada | Bitácora + Trinity de manuales |
+| `gestion-de-ia-iso-42001` | Playbook para aplicar ISO/IEC 42001:2023 (AI Management System) | ISO/IEC 42001:2023 |
+| `niveles-de-autonomia` | Asigna nivel de autonomía T0/T1/T2 a cada tarea según riesgo | ISO 42001 A.6 + CPMAI |
+| `revisar-siglas-y-afirmaciones` | Gate pre-entrega: caza acrónimos sin métricas y claims sin evidencia en PDFs/propuestas | Mueller alert |
+| `reescribir-instrucciones` | Reescritura disciplinada de system prompts en producción que fallan | Ingeniería de prompts |
+| `ciclo-de-trabajo` | Conductor del embudo canónico: lleva UNA tarea del problema al done verificado encadenando todos los gates (planteamiento→spec→pre-flight→premortem→build→e2e→refutar→retro) | CPMAI + ágil |
+| `especificacion` | Gate SPEC: 7 campos (qué/por qué/dónde/cómo/casos borde/verificación/rollback) antes de escribir código; spec-lite por default, SDD pleno solo cuando el riesgo lo paga | Spec-driven development |
+| `verificacion-previa` | Gate PRE-FLIGHT: verifica EN VIVO ubicación, tráfico, propiedad, método de deploy, rollback y radio de daño antes de tocar nada | Checklist de aviación |
+| `prueba-de-extremo-a-extremo` | Gate de SALIDA (Definition of Done): verificación end-to-end por tipo de tarea que toca el truth-maker, no un proxy, con control negativo | Anti-Gettier (Sosa/Goldman) |
 
 ---
 
@@ -44,13 +44,9 @@ git clone https://github.com/varelaia/claude-skills-public.git ~/claude-skills-p
 cd ~/claude-skills-public && ./install.sh
 ```
 
-Esto copia todos los skills a `~/.claude/skills/`. Para instalar solo algunos:
+El instalador requiere Python 3. Instala los 17 skills para Claude Code, Codex y Antigravity en sus rutas de descubrimiento. GLM los hereda de Claude. Las instalaciones anteriores y las carpetas personales se conservan. Los archivos gestionados se actualizan al repetir la instalación; cualquier edición personal se informa y se conserva.
 
-```bash
-./install.sh premortem refutar lean
-```
-
-Reinicia Claude Code y los skills estarán disponibles como `/premortem`, `/refutar`, etc.
+Para elegir uno, usa `./install.sh matriz-de-decision`. El instalador también acepta el nombre anterior `decision-matrix`. Reinicia el cliente y pide «usa matriz-de-decision» o escribe `/matriz-de-decision` en Claude.
 
 ---
 

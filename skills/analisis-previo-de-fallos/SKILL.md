@@ -1,5 +1,5 @@
 ---
-name: premortem
+name: analisis-previo-de-fallos
 description: >-
   Use BEFORE building, shipping, deploying, or letting an agent run autonomously — when
   you're about to commit to a plan and want to surface how it fails BEFORE it fails.
@@ -10,7 +10,7 @@ description: >-
   trap it catches: jumping from plan to execution without imagining the failure first — and,
   specifically for vibecoding, leaving a deterministic failure (dep alucinada, secreto, 4xx
   silencioso) to "model discipline" instead of a hard gate. NOT for killing a present claim
-  (that's /refutar) nor verifying current technical assumptions (that's /pre-flight) —
+  (that's /refutar) nor verifying current technical assumptions (that's /verificacion-previa) —
   premortem is about FUTURE failure of something you haven't shipped yet.
 ---
 
@@ -53,8 +53,8 @@ falla sería silenciosa, cara o difícil de deshacer, el premortem va **ANTES** 
 | Vas a **construir/desplegar/automatizar** algo y quieres ver el fracaso futuro | **premortem** (este) |
 | Vas a darle **autonomía a un agente** / soltar un build de IA / tocar prod de cliente | **premortem** |
 | Tienes un **claim/cifra presente** ("ya funciona", "73%") y vas a construir encima | `/refutar` |
-| Quieres validar **supuestos técnicos actuales** antes de tocar (mounts, env, rutas) | `/pre-flight` |
-| Vas a **elegir entre opciones** ponderadas | `decision-matrix` |
+| Quieres validar **supuestos técnicos actuales** antes de tocar (mounts, env, rutas) | `/verificacion-previa` |
+| Vas a **elegir entre opciones** ponderadas | `matriz-de-decision` |
 
 Premortem mira al **futuro** (¿cómo fracasa esto que aún no existe?); refutar mira al **presente**
 (¿este claim es falso ahora?); pre-flight mira el **estado actual** (¿mis supuestos se sostienen?).

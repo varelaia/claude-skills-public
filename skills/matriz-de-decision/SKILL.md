@@ -1,5 +1,5 @@
 ---
-name: decision-matrix
+name: matriz-de-decision
 description: >-
   Construye una matriz de decisión multicriterio en Markdown para elegir entre
   varias opciones evaluadas contra criterios ponderados. Cada celda muestra una
@@ -98,7 +98,7 @@ Arma el JSON y pásalo al script. **No calcules los totales ni los promedios a
 mano.**
 
 ```bash
-python3 ~/.claude/skills/decision-matrix/scripts/render_matrix.py /tmp/matriz.json
+python3 ~/.claude/skills/matriz-de-decision/scripts/render_matrix.py /tmp/matriz.json
 ```
 
 (O por stdin: `cat /tmp/matriz.json | python3 .../render_matrix.py`.)

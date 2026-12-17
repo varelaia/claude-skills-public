@@ -1,5 +1,5 @@
 ---
-name: orchestration-autonomy-tiers
+name: niveles-de-autonomia
 description: >-
   Marco de decisión para asignar a CUALQUIER tarea su nivel de autonomía
   (T0 manual / T1 semi-auto / T2 auto) según riesgo/impacto, y qué medir en cada

@@ -43,7 +43,7 @@ espacio de soluciones queda abierto.
 | Pedido | Skill |
 |---|---|
 | Inventario 4 tiers + objetivo + matriz + recomendación | **donde-estoy (este)** |
-| Elegir entre 2+ opciones YA definidas, sin inventario | `decision-matrix` |
+| Elegir entre 2+ opciones YA definidas, sin inventario | `matriz-de-decision` |
 | Definir UN problema puntual (síntoma→raíz) | un skill de definición de problema (p. ej. `/planteamiento`), si lo tienes |
 | Derivar preguntas de una superficie de datos | un skill de exploración de datos (p. ej. `preguntas-primero`), si lo tienes |
 | Atacar un claim/cifra presente | `/refutar` |
@@ -127,7 +127,7 @@ cat > /tmp/donde-estoy-matriz.json << 'EOF'
  "opciones": [{"nombre": "Opción A", "puntuaciones": {"Impacto en <meta>": 9, "Costo/esfuerzo": 6, "Riesgo si no se hace": 8}},
               {"nombre": "Opción B", "puntuaciones": {"Impacto en <meta>": 7, "Costo/esfuerzo": 4, "Riesgo si no se hace": 5}}]}
 EOF
-python3 ~/.claude/skills/decision-matrix/scripts/render_matrix.py /tmp/donde-estoy-matriz.json
+python3 ~/.claude/skills/matriz-de-decision/scripts/render_matrix.py /tmp/donde-estoy-matriz.json
 ```
 
 El script produce la tabla Markdown completa: celda = puntuación + ↑/=/↓ vs

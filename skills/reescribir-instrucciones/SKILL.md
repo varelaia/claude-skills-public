@@ -1,5 +1,5 @@
 ---
-name: prompt-rewrite
+name: reescribir-instrucciones
 description: "Reescritura disciplinada de system prompts en producción que fallan. INVOCAR cuando: bot/asistente ignora reglas del prompt, responde seco/genérico, alucina memoria o datos que no existen, prompt creció >12K chars, user reporta 'no tiene personalidad' / 'inventa cosas' / 'no me hace caso' / 'no me recuerda'. Para LLMs chat (Claude/GPT) y voz Realtime. Proceso: captura datos reales del fallo + crítica experta vía codemaster + reescritura con XML semántico + dialog pair few-shots + sentinel NONE para memoria + addenda condicionales + deploy con 4 capas de persistencia (disco/imagen/restore/git tag) + validación E2E con reproducción del usuario."
 user-invocable: true
 ---
